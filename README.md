@@ -154,8 +154,15 @@ Each test compares `data/output.txt` with the expected result and checks memory 
 
 ---
 
+## License
+
+- This project is distributed under the **MIT License**.  
+- See [LICENSE](./LICENSE) for details.
+
+---
+
 ## Author
 
 - **Carp Andrei-Costin**  
-- Faculty of Automatic Control and Computers, University Politehnica of Bucharest  
-- Developed during the first academic year (2024–2025) as part of a **university homework** within the **Data Structures and Algorithms** course, later refactored and published as a modular open-source project.
+- Faculty of Automatic Control and Computers, **University Politehnica of Bucharest**  
+- Developed during the **first academic year (2024–2025)** as part of a **university homework** within the **Data Structures and Algorithms** course, later refactored and published as a modular open-source project.
