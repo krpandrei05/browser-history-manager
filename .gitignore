@@ -1,0 +1,5 @@
+browser-history-manager
+*.o
+valgrind_result.txt
+data/input.txt
+data/output.txt
